@@ -18,7 +18,7 @@
 
 </div>
 
-Your fans got loud an hour ago. Was it the game, the video export or a browser tab? TempLens keeps up to 90 days of CPU, GPU,
+Your fans got loud an hour ago. Was it the game, the video export or the browser? TempLens keeps up to 90 days of CPU, GPU,
 SSD and motherboard temperatures on charts, and marks which game or heavy program was running at each moment.
 
 ## What you get
@@ -34,6 +34,8 @@ SSD and motherboard temperatures on charts, and marks which game or heavy progra
 - **Updates in one click.** Your history and settings stay as they are.
 
 <img src="images/values-under-the-mouse.png" width="900" alt="GPU temperature chart in TempLens: pointing at a moment shows the temperature, load, fan speed and the game that was running" />
+
+<sub>Demo mode, simulated temperatures.</sub>
 
 There are no ads, no account and no paid version.
 

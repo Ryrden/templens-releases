@@ -18,7 +18,7 @@
 
 </div>
 
-As ventoinhas dispararam uma hora atrás. Foi o jogo, o vídeo exportando ou uma aba do navegador? O TempLens guarda até 90 dias de
+As ventoinhas dispararam uma hora atrás. Foi o jogo, o vídeo exportando ou o navegador? O TempLens guarda até 90 dias de
 temperatura do processador, da placa de vídeo, do SSD e da placa-mãe em gráficos, e marca qual jogo ou programa pesado estava
 aberto em cada momento. A interface do app está em inglês.
 
@@ -35,6 +35,8 @@ aberto em cada momento. A interface do app está em inglês.
 - **Atualização em um clique.** Seu histórico e suas configurações continuam como estão.
 
 <img src="images/values-under-the-mouse.png" width="900" alt="Gráfico de temperatura da GPU no TempLens: apontar para um momento mostra a temperatura, o uso, a ventoinha e o jogo que estava aberto" />
+
+<sub>Modo demo, temperaturas simuladas.</sub>
 
 Sem anúncios, sem conta e sem versão paga.
 
