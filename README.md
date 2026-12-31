@@ -8,7 +8,7 @@
 
 ### [⬇ Download TempLens for Windows](https://github.com/Ryrden/templens-releases/releases/latest/download/TempLens-win-x64.zip)
 
-**[Visit the website: templens.vercel.app](https://templens.vercel.app/en)**
+**[Visit the website: templens.ryansouza.dev](https://templens.ryansouza.dev/en)**
 
 [Install](#install) · [Privacy](#privacy) · [FAQ](#faq) · [Português](README.pt-BR.md)
 
@@ -63,7 +63,7 @@ Temperatures, program names and history stay on your PC. TempLens goes online fo
 - **Updates.** It asks GitHub if there is a new version. You can turn this off.
 - **An anonymous count, only if you say yes.** It sends Google Analytics a random number and the TempLens version.
 
-[Read exactly what stays and what leaves your PC](https://templens.vercel.app/en/privacy).
+[Read exactly what stays and what leaves your PC](https://templens.ryansouza.dev/en/privacy).
 
 ## FAQ
 
@@ -94,7 +94,7 @@ No. This repository has the downloads and is the place to report problems.
 ### How do I uninstall it?
 
 Turn off **Start with Windows** in Settings, exit TempLens from the tray icon and delete `TempLens.exe`.
-[See how to delete the history too](https://templens.vercel.app/en#help).
+[See how to delete the history too](https://templens.ryansouza.dev/en#help).
 
 ## Found a problem?
 
@@ -105,6 +105,6 @@ Issues are public, so leave personal data out.
 
 ### [⬇ Download TempLens for Windows](https://github.com/Ryrden/templens-releases/releases/latest/download/TempLens-win-x64.zip)
 
-[Visit the website: templens.vercel.app](https://templens.vercel.app/en)
+[Visit the website: templens.ryansouza.dev](https://templens.ryansouza.dev/en)
 
 </div>

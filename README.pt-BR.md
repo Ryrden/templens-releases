@@ -8,7 +8,7 @@
 
 ### [⬇ Baixar o TempLens para Windows](https://github.com/Ryrden/templens-releases/releases/latest/download/TempLens-win-x64.zip)
 
-**[Conheça o site: templens.vercel.app](https://templens.vercel.app)**
+**[Conheça o site: templens.ryansouza.dev](https://templens.ryansouza.dev)**
 
 [Instalar](#instalar) · [Privacidade](#privacidade) · [Dúvidas](#dúvidas) · [English](README.md)
 
@@ -64,7 +64,7 @@ Temperaturas, nomes de programas e histórico ficam no seu PC. O TempLens usa a 
 - **Atualizações.** Ele pergunta ao GitHub se há versão nova. Dá para desligar.
 - **Uma contagem anônima, só se você aceitar.** Ela envia ao Google Analytics um número aleatório e a versão do TempLens.
 
-[Leia exatamente o que fica no PC e o que sai dele](https://templens.vercel.app/privacidade).
+[Leia exatamente o que fica no PC e o que sai dele](https://templens.ryansouza.dev/privacidade).
 
 ## Dúvidas
 
@@ -95,7 +95,7 @@ Não. Este repositório tem os downloads e é o lugar para relatar problemas.
 ### Como desinstalar?
 
 Desligue **Start with Windows** em Settings, feche o TempLens pelo ícone ao lado do relógio e apague o `TempLens.exe`.
-[Veja como apagar também o histórico](https://templens.vercel.app/#help).
+[Veja como apagar também o histórico](https://templens.ryansouza.dev/#help).
 
 ## Achou um problema?
 
@@ -106,6 +106,6 @@ Os relatos são públicos, então não inclua dados pessoais.
 
 ### [⬇ Baixar o TempLens para Windows](https://github.com/Ryrden/templens-releases/releases/latest/download/TempLens-win-x64.zip)
 
-[Conheça o site: templens.vercel.app](https://templens.vercel.app)
+[Conheça o site: templens.ryansouza.dev](https://templens.ryansouza.dev)
 
 </div>
